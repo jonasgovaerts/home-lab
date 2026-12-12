@@ -1,4 +1,5 @@
 resources:
+- agents-rbac
 - argo
 - cert-manager
 - traefik
